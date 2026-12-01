@@ -2,12 +2,13 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 
-test('every Horizon evaluation metric is a flagged placeholder with a method', () => {
+test('Horizon evaluation lists planned metrics with a method and no unmeasured values', () => {
   const { metrics } = JSON.parse(fs.readFileSync('components/projects/horizon/data/eval.json', 'utf8'));
   assert.equal(metrics.length, 5);
   for (const m of metrics) {
-    assert.equal(m.placeholder, true, m.label);
-    assert.ok(m.value && m.label && m.how, m.label);
+    assert.ok(m.label && m.how, m.label);
+    assert.equal(m.value, undefined, m.label);
+    assert.equal(m.placeholder, undefined, m.label);
   }
 });
 

@@ -4,15 +4,10 @@ import fs from 'node:fs';
 
 const data = JSON.parse(fs.readFileSync('components/projects/battery-lifetime/data/results.json', 'utf8'));
 
-test('every battery result is a flagged placeholder', () => {
-  assert.equal(data.headline.placeholder, true);
-  assert.equal(data.mapeVsFraction.placeholder, true);
-  assert.equal(data.models.placeholder, true);
-});
-
-test('MAPE-vs-data curve is ordered by data fraction', () => {
-  const xs = data.mapeVsFraction.points.map((p) => p[0]);
-  assert.deepEqual(xs, [...xs].sort((a, b) => a - b));
+test('no invented battery results ship', () => {
+  assert.deepEqual(Object.keys(data).sort(), ['search', 'source']);
+  const page = fs.readFileSync('components/projects/battery-lifetime/Page.jsx', 'utf8');
+  assert.doesNotMatch(page, /MAPE|placeholder/);
 });
 
 test('search-space numbers match the pipeline design notes', () => {

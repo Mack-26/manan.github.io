@@ -106,7 +106,7 @@ export default function Page() {
         facts={[
           { label: 'Role', value: 'Designed the adaptive critic, led the method' },
           { label: 'Team', value: 'Course project, ECE 567 · UMich' },
-          { label: 'When', value: 'Winter 2026' },
+          { label: 'When', value: '2026' },
           { label: 'Stack', value: 'PyTorch · TorchRL · BenchMARL' },
           { label: 'Scale', value: '4 tasks × 6 methods × 3 seeds = 72 runs' },
         ]}

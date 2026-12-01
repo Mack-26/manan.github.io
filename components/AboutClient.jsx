@@ -23,22 +23,34 @@ const DIVE_SLIDES = [
 /* ── Experience data ── */
 const EXPERIENCE = [
   {
-    role: 'MS in Computer Science',
+    role: 'Researcher',
     org: 'University of Michigan',
-    period: 'Aug 2024 – Present',
-    desc: 'Specialisation in AI/ML. Research in VLMs, climate ML, and EV battery prediction.',
+    period: '2026 – Present',
+    desc: 'Reinforcement learning, VLMs and multimodal learning.',
   },
   {
-    role: 'AI Engineer Intern',
+    role: 'AI Engineering Intern',
+    org: 'Honeywell',
+    period: '2026',
+    desc: 'Language models for edge AI and multi-agent systems.',
+  },
+  {
+    role: 'MS in Electrical & Computer Engineering',
+    org: 'University of Michigan',
+    period: '2025 – 2027',
+    desc: 'Specializing in machine learning and signal processing.',
+  },
+  {
+    role: 'AI Engineer',
     org: 'AuxoAI',
-    period: 'May 2024 – Aug 2024',
-    desc: 'Built production RAG pipelines and LLM-powered workflow automation tools.',
+    period: '2023 – 2025',
+    desc: 'Built retrieval and text-to-SQL systems for an enterprise AI platform.',
   },
   {
-    role: 'BE in Computer Engineering',
-    org: 'SPIT, Mumbai University',
-    period: 'Aug 2020 – May 2024',
-    desc: 'Published IEEE research on blockchain birth certificates. Led multiple engineering projects.',
+    role: 'B.Tech in Electronics & Telecommunication',
+    org: 'Sardar Patel Institute of Technology',
+    period: '2019 – 2023',
+    desc: 'Published IEEE research on blockchain birth certificates.',
   },
 ];
 

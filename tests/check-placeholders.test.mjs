@@ -14,3 +14,7 @@ test('finds only files with placeholder: true', () => {
   assert.equal(found.length, 1);
   assert.equal(found[0].line, 3);
 });
+
+test('the site ships no placeholder metrics', () => {
+  assert.deepEqual(findPlaceholders(['data', 'components/projects']), []);
+});

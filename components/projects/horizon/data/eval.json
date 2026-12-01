@@ -1,35 +1,25 @@
 {
-  "source": "PLACEHOLDERS: invented stand-in values, to be replaced with measured numbers",
+  "source": "Planned evaluation metrics. None are measured yet, so no values are shown.",
   "metrics": [
     {
-      "value": "0.91",
-      "label": "retrieval hit@5",
-      "how": "to be measured: share of held-out course questions whose answer passage is in the top 5 retrieved chunks",
-      "placeholder": true
+      "label": "Retrieval hit@5",
+      "how": "To be measured: share of held-out course questions whose answer passage is in the top 5 retrieved chunks"
     },
     {
-      "value": "94%",
-      "label": "answer sentences grounded in a cited source",
-      "how": "to be measured: LLM-judge check of each sentence against the chunks it cites",
-      "placeholder": true
+      "label": "Answer sentences grounded in a cited source",
+      "how": "To be measured: LLM-judge check of each sentence against the chunks it cites"
     },
     {
-      "value": "1.8 s",
-      "label": "median time to answer (p95: 3.6 s)",
-      "how": "to be measured: question submitted to answer shown",
-      "placeholder": true
+      "label": "Time to answer (median and p95)",
+      "how": "To be measured: question submitted to answer shown"
     },
     {
-      "value": "38%",
-      "label": "answers with a peer verification vote",
-      "how": "to be measured: the health metric: are classmates checking the AI?",
-      "placeholder": true
+      "label": "Answers with a peer verification vote",
+      "how": "To be measured: the health metric: are classmates checking the AI?"
     },
     {
-      "value": "2.4",
-      "label": "questions per student per session",
-      "how": "to be measured: across active study groups over a term",
-      "placeholder": true
+      "label": "Questions per student per session",
+      "how": "To be measured: across active study groups over a term"
     }
   ]
 }

@@ -4,13 +4,11 @@ import Section, { Prose } from '@/components/projects/blocks/Section';
 import StatRow from '@/components/projects/blocks/StatRow';
 import Figure from '@/components/projects/blocks/Figure';
 import Callout from '@/components/projects/blocks/Callout';
-import LineChart from '@/components/projects/charts/LineChart';
-import BarChart from '@/components/projects/charts/BarChart';
 import PipelineFlow from './PipelineFlow';
 import SubsetSearchViz from './SubsetSearchViz';
 import results from './data/results.json';
 
-const { search, headline, mapeVsFraction, models } = results;
+const { search } = results;
 
 export default function Page() {
   return (
@@ -28,7 +26,6 @@ export default function Page() {
         media={
           <StatRow
             stats={[
-              { value: headline.value, label: headline.label, placeholder: headline.placeholder },
               { value: '≤ 25%', label: 'of the labelled data used for training', note: 'a hard cap, enforced by the search' },
               { value: '3', label: 'physical degradation modes as features', note: 'LLI, LAM_PE, LAM_NE' },
             ]}
@@ -84,30 +81,13 @@ export default function Page() {
         </Callout>
       </Section>
 
-      <Section n={4} label="Results" title="How much data is enough?">
+      <Section n={4} label="Results" title="Where it stands">
         <Prose>
           <p>
-            Values tagged <em>prelim.</em> are placeholders, not yet measured on the final held-out set, and will be
-            replaced with the real results.
+            Accuracy on the final held-out set is not yet measured, so this page doesn’t quote an error number. It
+            will be added here once the evaluation is done.
           </p>
         </Prose>
-        <Figure provenance="illustrative" caption="Lifetime error on held-out batteries as the training fraction grows (prelim.).">
-          <LineChart
-            series={[{ name: 'MAPE on held-out data', color: 'var(--olive)', emphasis: true, points: mapeVsFraction.points }]}
-            xDomain={[0, 100]}
-            yDomain={[0, 8]}
-            xLabel="% of labelled data used for training"
-            yLabel="MAPE (%)"
-            ariaLabel="Error falls as more data is used, flattening after 25 percent."
-          />
-        </Figure>
-        <Figure provenance="illustrative" caption="Final candidates on the same held-out set (prelim.). Lower is better.">
-          <BarChart
-            bars={models.rows.map((r, i) => ({ label: r.label, value: r.value, emphasis: i === 0 }))}
-            unit="%"
-            ariaLabel="Model comparison by MAPE"
-          />
-        </Figure>
         <Prose>
           <p>
             <strong>Why gradient-boosted trees for the surrogate:</strong> the data is small and tabular, where

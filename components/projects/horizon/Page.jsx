@@ -84,15 +84,21 @@ export default function Page() {
         </Prose>
       </Section>
 
-      <Section n={4} label="Evaluation" title="How I’m measuring it">
+      <Section n={4} label="Evaluation" title="How I’ll measure it">
         <Prose>
           <p>
             Two kinds of evidence matter: is the AI grounded, and do students actually use the shared feed? These are
-            the metrics I’m tracking. Values tagged <em>prelim.</em> are placeholders, not yet measured, and will be
-            replaced with real numbers.
+            the metrics I’ll track. They are not yet measured, so no numbers are shown; results will be added here
+            once they are.
           </p>
+          <ul>
+            {evaluation.metrics.map((m) => (
+              <li key={m.label}>
+                <strong>{m.label}.</strong> {m.how.replace(/^To be measured:\s*/i, '')}
+              </li>
+            ))}
+          </ul>
         </Prose>
-        <StatRow stats={evaluation.metrics.map((m) => ({ value: m.value, label: m.label, note: m.how, placeholder: m.placeholder }))} />
       </Section>
 
       <Section n={5} label="Next" title="What’s next">

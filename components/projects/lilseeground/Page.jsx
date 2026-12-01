@@ -56,7 +56,7 @@ export default function Page() {
         facts={[
           { label: 'Role', value: 'Led the project · team of 3' },
           { label: 'With', value: 'Vu Nguyen, Sarang Rajeev' },
-          { label: 'When', value: 'Winter 2026 · University of Michigan' },
+          { label: 'When', value: '2026 · University of Michigan' },
           { label: 'Stack', value: 'Qwen3-VL · vLLM · PyTorch3D' },
           { label: 'Paper', value: 'Read the PDF ↗', href: '/projects/lilseeground/paper.pdf' },
           { label: 'Code', value: 'GitHub ↗', href: 'https://github.com/Vu-Nguyen19/LilSeeGround' },

@@ -27,7 +27,7 @@ export default function Page() {
         facts={[
           { label: 'Role', value: 'Founder & Lead Developer' },
           { label: 'Client', value: 'A telecom equipment manufacturer' },
-          { label: 'Timeline', value: 'Jan – Jul 2024' },
+          { label: 'Timeline', value: '2024' },
           { label: 'Team', value: 'Me, 1 UX designer, 2 front-end devs' },
           { label: 'Stack', value: 'Flutter · BLoC · Hive' },
         ]}
@@ -102,8 +102,8 @@ export default function Page() {
       <Section n={5} label="Outcome" title="Shipped, and still growing">
         <StatRow
           stats={[
-            { value: '400+', label: 'employees at launch', note: 'July 2024' },
-            { value: '1000+', label: 'internal users', note: 'as of February 2026' },
+            { value: '400+', label: 'employees at launch', note: '2024' },
+            { value: '1000+', label: 'internal users', note: 'as of 2026' },
             { value: '~30%', label: 'fewer disputed or incorrect attendance entries', note: 'before vs after launch' },
           ]}
         />
