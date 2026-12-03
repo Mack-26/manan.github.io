@@ -16,6 +16,9 @@ const nextConfig = {
       { source: '/about', destination: '/', permanent: true },
       // Posts moved from /blog to /writing.
       { source: '/blog', destination: '/writing', permanent: true },
+      // Removed post: send old links to the list, not a 404. Must come before /blog/:slug.
+      { source: '/blog/battery-ml-analysis', destination: '/writing', permanent: true },
+      { source: '/writing/battery-ml-analysis', destination: '/writing', permanent: true },
       { source: '/blog/:slug', destination: '/writing/:slug', permanent: true },
       // The old VLM research card now lives on the Research page.
       { source: '/projects/vlm-research', destination: '/research', permanent: true },

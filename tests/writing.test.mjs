@@ -5,7 +5,8 @@ import config from '../next.config.mjs';
 
 test('posts load from content/writing, newest first, with the fields pages need', () => {
   const posts = getPosts();
-  assert.ok(posts.length >= 3);
+  assert.ok(posts.length >= 2);
+  assert.ok(!posts.some((p) => p.slug === 'battery-ml-analysis'), 'battery post was removed');
   for (const p of posts) {
     assert.match(p.slug, /^[a-z0-9-]+$/);
     assert.match(p.date, /^\d{4}-\d{2}-\d{2}$/);
