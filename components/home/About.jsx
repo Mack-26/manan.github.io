@@ -1,11 +1,8 @@
 import s from './home.module.css';
 import { RESUME_URL } from './SiteHeader';
 
-export const LINKS = {
-  github: 'https://github.com/Mack-26',
-  linkedin: 'https://www.linkedin.com/in/mananarora2611/',
-  email: 'aromanan@umich.edu',
-};
+export { LINKS } from '@/data/profile';
+import { LINKS } from '@/data/profile';
 
 export default function About() {
   return (

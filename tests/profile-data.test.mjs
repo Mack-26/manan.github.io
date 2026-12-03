@@ -1,0 +1,31 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { experience, honours, education, intro, LINKS } from '../data/profile.js';
+
+const ZELL = 'https://zli.umich.edu/meet-the-2026-2027-zell-entrepreneurs/';
+
+test('experience rows, in order', () => {
+  assert.deepEqual(experience.map((e) => e.org), ['Corso Lab, University of Michigan', 'University of Michigan', 'Honeywell', 'AuxoAI']);
+  const gsi = experience[1];
+  assert.equal(gsi.role, 'Graduate Student Instructor, ENGR 100: Computational Machine Learning');
+  assert.equal(gsi.dates, 'Winter 2027');
+});
+
+test('Zell honour links out and does not describe Horizon', () => {
+  assert.equal(honours[0].href, ZELL);
+  assert.match(honours[0].detail, /\$10,000/);
+  assert.match(honours[0].detail, /Horizon/);
+  assert.doesNotMatch(JSON.stringify(honours), /lending|credit|classroom|education/i);
+});
+
+test('intro names the facts the owner gave', () => {
+  const text = intro.join(' ');
+  for (const s of ['ENGR 100', 'Corso', 'CVPR 2027', 'Zell']) assert.ok(text.includes(s), s);
+  assert.doesNotMatch(text, /lending|credit|classroom/i);
+});
+
+test('education and links', () => {
+  assert.equal(education.length, 2);
+  assert.equal(LINKS.email, 'aromanan@umich.edu');
+  assert.equal(LINKS.resume, '/assets/Manan_Arora_Resume.pdf');
+});

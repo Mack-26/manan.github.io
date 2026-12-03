@@ -1,6 +1,6 @@
 import s from './home.module.css';
 import { RESUME_URL } from './SiteHeader';
-import { LINKS } from './About';
+import { LINKS } from '@/data/profile';
 
 export default function Footer() {
   return (

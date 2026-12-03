@@ -1,5 +1,5 @@
 import s from './blocks.module.css';
-import { LINKS } from '@/components/home/About';
+import { LINKS } from '@/data/profile';
 import { RESUME_URL } from '@/components/home/SiteHeader';
 
 export default function ReachOut({ line = 'Working on something like this? I’d love to hear about it.' }) {

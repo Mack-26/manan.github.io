@@ -4,7 +4,7 @@ import { useState } from 'react';
 import Link from 'next/link';
 import s from './hello.module.css';
 import { RESUME_URL } from '@/components/home/SiteHeader';
-import { LINKS } from '@/components/home/About';
+import { LINKS } from '@/data/profile';
 
 const EMAIL = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
 
