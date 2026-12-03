@@ -5,7 +5,7 @@ import { experience, honours, education, intro, LINKS } from '../data/profile.js
 const ZELL = 'https://zli.umich.edu/meet-the-2026-2027-zell-entrepreneurs/';
 
 test('experience rows, in order', () => {
-  assert.deepEqual(experience.map((e) => e.org), ['Corso Lab, University of Michigan', 'University of Michigan', 'Honeywell', 'AuxoAI']);
+  assert.deepEqual(experience.map((e) => e.org), ['Corso Lab, University of Michigan', 'University of Michigan', 'Honeywell', 'AuxoAI (valued at $200M+)']);
   const gsi = experience[1];
   assert.equal(gsi.role, 'Graduate Student Instructor, ENGR 100: Computational Machine Learning');
   assert.equal(gsi.dates, 'Winter 2027');
@@ -26,6 +26,9 @@ test('intro names the facts the owner gave', () => {
   assert.ok(text.includes('I learn best by building'));
   assert.ok(text.includes('messing around'));
   assert.doesNotMatch(text, /this summer/i);
+  // AuxoAI stays high level: founding engineer, no product specifics.
+  assert.ok(text.includes('founding engineers at AuxoAI (valued at $200M+)'));
+  assert.doesNotMatch(text, /text-to-SQL|retrieval/i);
 });
 
 test('education and links', () => {

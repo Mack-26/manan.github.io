@@ -11,7 +11,7 @@ export const LINKS = {
 export const intro = [
   'I’m Manan, an AI engineer and researcher doing my MS in Electrical & Computer Engineering at the University of Michigan, where I’m also a Graduate Student Instructor for ENGR 100: Computational Machine Learning.',
   'These days I’ve been spending most of my time in Jason Corso’s lab, messing around with video and vision-language models: long videos, surgical video, and whether a model is really looking at what it describes. A first-author paper is in review at CVPR 2027.',
-  'I’m also a 2026–2027 Zell Entrepreneur, with $10,000 to build Horizon. Before Michigan I spent two years at AuxoAI building retrieval and text-to-SQL systems, and in 2026 I was an AI engineering intern at Honeywell.',
+  'I’m also a 2026–2027 Zell Entrepreneur, with $10,000 to build Horizon. Before Michigan I was one of the founding engineers at AuxoAI (valued at $200M+), working on AI models and tooling, and in 2026 I was an AI engineering intern at Honeywell.',
   'I learn best by building, so a lot of what’s here started as a question I wanted to see working for myself. I’d love to give back too, so if there’s any way I can help, my inbox is open :)',
 ];
 
@@ -19,7 +19,7 @@ export const experience = [
   { org: 'Corso Lab, University of Michigan', role: 'Researcher', dates: '2026–now' },
   { org: 'University of Michigan', role: 'Graduate Student Instructor, ENGR 100: Computational Machine Learning', dates: 'Winter 2027' },
   { org: 'Honeywell', role: 'AI Engineering Intern', dates: '2026' },
-  { org: 'AuxoAI', role: 'AI Engineer', dates: '2023–2025' },
+  { org: 'AuxoAI (valued at $200M+)', role: 'Founding engineer, AI models and tooling', dates: '2023–2025' },
 ];
 
 export const honours = [
