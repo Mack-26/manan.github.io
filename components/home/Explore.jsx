@@ -65,7 +65,9 @@ function DesktopCards({ reduced }) {
   // Fill the screen below the heading, within sensible bounds (design: 600). When a card is
   // open the 96px question row appears, so the cards give that back and the section stays
   // one screen tall (it's a scroll-snap page).
-  const H = Math.round(clamp(vh - 230 - (t ? 96 : 0), 520, 720));
+  // Fixed height: the page no longer snaps one screen per section, and taller cards pushed the
+  // bottom-anchored Reason preview far below its title on tall screens.
+  const H = 560;
   const eq = (W - 2 * GAP) / 3, open = Math.round(W * OPEN), mini = (W - open - 2 * GAP) / 2;
 
   return (
