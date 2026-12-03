@@ -13,10 +13,10 @@ test('each featured card has a hook and a metric', () => {
     assert.ok(p.card?.metric?.value && p.card.metric.label, p.slug);
   }
 });
-test('replaced entries are gone and VLM research stays', () => {
+test('replaced entries are gone; VLM research moved to /research', () => {
   const slugs = projects.map((p) => p.slug);
   assert.ok(!slugs.includes('learnpool'));
-  assert.ok(slugs.includes('vlm-research'));
+  assert.ok(!slugs.includes('vlm-research'));
 });
 test('content rules: no hackathon, lab, client name or unsupported HRMS claims', () => {
   const text = JSON.stringify(projects.filter((p) => p.featured));

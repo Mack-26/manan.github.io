@@ -124,22 +124,6 @@ export const projects = [
     artifact: null,
   },
   {
-    slug: 'vlm-research',
-    title: 'VLM Research',
-    type: 'Research',
-    meta: 'Independent Research · 2024',
-    summary:
-      'Research on Vision-Language Models. Code and details will be made available following publication.',
-    tags: ['VLMs', 'Multimodal AI', 'Computer Vision', 'NLP'],
-    problem:
-      'Details to follow upon publication.',
-    solution:
-      'Details to follow upon publication.',
-    links: [],
-    artifact: null,
-    codeNote: 'Code and paper will be released after publication.',
-  },
-  {
     slug: 'so101-robot',
     title: 'SO101 Robot',
     type: 'Project',
