@@ -56,7 +56,7 @@
 ### Task 2: Headshot
 
 **Files:**
-- Create: `public/assets/headshot.jpg` (480×480 JPEG, quality ~82), made from the owner's photo. The source is `/private/tmp/claude-501/-Users-mananarora-Desktop-Resume-General-Resume-Software-Engineer-Full-Time-Resumes/2a91ce97-48c8-4a1c-9187-63f80bf67a85/images/2.png`, which is 1714×2156. If it's gone, use the copy at `$CLAUDE_JOB_DIR/tmp/headshot/original.png`.
+- Create: `public/assets/headshot.jpg`: done already. A 480×480 JPEG (~56 KB) cropped from the owner's original `~/Desktop/Manan/Professional Photos/MananArora.JPG` (2806×3530) with `sips -c 2300 2300 --cropOffset 0 110`, then `-Z 480`, quality 84. The owner wants a round cut, so CSS shows it as a circle (`border-radius: 50%`). The crop keeps all the hair inside the circle and the tie knot at the bottom.
 - Modify: `components/hello/HelloPage.jsx:64` (src and alt "Manan Arora"), `app/hi/contact.vcf/route.js:30` (read `headshot.jpg`)
 - Test: `tests/headshot.test.mjs`
 
@@ -66,8 +66,8 @@
   - `app/hi/contact.vcf/route.js` contains `headshot.jpg`;
   - no file under `app/` or `components/` references `avatar.jpg`.
 - [ ] **Step 2:** Run `npm test` and expect FAIL.
-- [ ] **Step 3:** Crop a square centred on the face: about 1300px wide, top edge about 250px, so the hair top to the tie knot is in frame. Use `sips -c 1300 1300 --cropOffset 250 207`, then `sips -Z 480 -s format jpeg -s formatOptions 82`. Update the two references.
-- [ ] **Step 4:** Run `npm test` and expect PASS. Open the image and check the face is centred with no hair clipped.
+- [ ] **Step 3:** Update the two references. The image already exists.
+- [ ] **Step 4:** Run `npm test` and expect PASS.
 - [ ] **Step 5: Commit:** `git commit -m "Use the new headshot"`
 
 ### Task 3: Profile data
