@@ -2,9 +2,11 @@ import Link from 'next/link';
 import q from './quiet.module.css';
 import { experience, honours, education } from '@/data/profile';
 import { researchProjects } from '@/data/research';
+import { getPosts } from '@/lib/posts.mjs';
+import { formatDate } from '@/lib/date.mjs';
 
 // rows: { key, title, sub?, date?, href? }. Internal hrefs use next/link; others open in a new tab.
-export function ListSection({ title, rows }) {
+export function ListSection({ title, rows, more }) {
   return (
     <section className={q.section} aria-label={title}>
       <h2 className={q.h2}>{title}</h2>
@@ -30,6 +32,11 @@ export function ListSection({ title, rows }) {
           );
         })}
       </ul>
+      {more && (
+        <Link className={q.more} href={more.href}>
+          {more.label} →
+        </Link>
+      )}
     </section>
   );
 }
@@ -41,6 +48,13 @@ export function HomeLists() {
         <ListSection
           title="Research"
           rows={researchProjects.map((p) => ({ key: p.id, title: p.title, sub: p.status, href: `/research#${p.id}` }))}
+        />
+        <ListSection
+          title="Writing"
+          rows={getPosts()
+            .slice(0, 3)
+            .map((p) => ({ key: p.slug, title: p.title, date: formatDate(p.date), href: `/writing/${p.slug}` }))}
+          more={{ href: '/writing', label: 'All writing' }}
         />
       </div>
       <div>

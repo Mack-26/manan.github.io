@@ -14,6 +14,9 @@ const nextConfig = {
       { source: '/projects/learnpool', destination: '/projects/horizon', permanent: true },
       // The home page is the about page now.
       { source: '/about', destination: '/', permanent: true },
+      // Posts moved from /blog to /writing.
+      { source: '/blog', destination: '/writing', permanent: true },
+      { source: '/blog/:slug', destination: '/writing/:slug', permanent: true },
       // The old VLM research card now lives on the Research page.
       { source: '/projects/vlm-research', destination: '/research', permanent: true },
     ];

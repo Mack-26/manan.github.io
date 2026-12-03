@@ -46,8 +46,8 @@ test('no inline uppercase labels in JSX either', () => {
   assert.deepEqual(offenders(/textTransform:\s*['"]uppercase['"]/, (f) => /\.(js|jsx)$/.test(f)), []);
 });
 
-test('the /writing stub uses the quiet style, not the old kicker and heavy rule', () => {
-  const src = fs.readFileSync('components/home/StubPage.jsx', 'utf8');
+test('the /writing page uses the new style, not the old kicker and heavy rule', () => {
+  const src = fs.readFileSync('app/writing/page.js', 'utf8');
   assert.doesNotMatch(src, /s\.kicker|s\.sectionHead|s\.h2/);
 });
 
