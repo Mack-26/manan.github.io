@@ -69,21 +69,7 @@ function ProjectRow({ project }) {
     >
       {/* Top line: badge + meta + arrow */}
       <div style={{ display: 'flex', alignItems: 'center', gap: '1rem', marginBottom: '0.6rem' }}>
-        <span
-          style={{
-            fontSize: '0.6rem',
-            textTransform: 'uppercase',
-            letterSpacing: '0.16em',
-            fontWeight: 700,
-            color: 'var(--accent)',
-            background: 'rgba(255, 97, 26, 0.09)',
-            padding: '0.25rem 0.7rem',
-            borderRadius: '100px',
-            flexShrink: 0,
-          }}
-        >
-          {project.type}
-        </span>
+        <span style={{ fontSize: '15px', color: 'var(--ink-2)', flexShrink: 0 }}>{project.type}</span>
         {project.meta && (
           <span
             style={{
@@ -138,25 +124,6 @@ function ProjectRow({ project }) {
       >
         {project.summary}
       </p>
-
-      {/* Tags */}
-      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.4rem' }}>
-        {project.tags.map((tag) => (
-          <span
-            key={tag}
-            style={{
-              fontSize: '0.67rem',
-              padding: '0.28rem 0.7rem',
-              border: '1px solid var(--border)',
-              borderRadius: '100px',
-              color: 'var(--fg-muted)',
-              fontWeight: 500,
-            }}
-          >
-            {tag}
-          </span>
-        ))}
-      </div>
 
       {/* Bottom rule */}
       <div className="proj-row-rule" />

@@ -31,7 +31,7 @@
 
 .body { padding: 1.25rem 1.25rem 1.4rem; display: flex; flex-direction: column; gap: 0.7rem; flex: 1; }
 .top { display: flex; justify-content: space-between; gap: 1rem; font-family: var(--mono); font-size: 0.68rem; color: var(--muted); }
-.type { color: var(--olive); }
+.type { color: var(--ink-2); }
 .title { font-size: 1.35rem; font-weight: 600; letter-spacing: -0.02em; line-height: 1.2; }
 .hook { font-size: 0.93rem; line-height: 1.55; color: var(--ink-2); }
 

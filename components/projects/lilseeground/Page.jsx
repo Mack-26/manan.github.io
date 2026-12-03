@@ -64,7 +64,7 @@ export default function Page() {
         media={
           <Figure
             provenance="real"
-            caption="Real answers from both models on ScanRefer validation scenes. Every object in the render carries a number; the rings show which number each model chose. Green ring = right (IoU ≥ 0.25 with the true box). Use ← → to step through."
+            caption="Real answers from both models on ScanRefer validation scenes. Every object in the render carries a number; the rings show which number each model chose. Solid blue ring = right; dashed red ring = wrong (IoU ≥ 0.25 with the true box). Use ← → to step through."
             bare
           >
             <GroundingDemo />
