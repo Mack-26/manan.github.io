@@ -1,29 +1,21 @@
 import Link from 'next/link';
-import s from './home.module.css';
+import q from './quiet.module.css';
 
-// Placeholder for routes the new nav links to before their pages exist.
-export default function StubPage({ kicker, title, blurb, archive }) {
+// Placeholder for routes the nav links to before their pages exist, in the quiet style.
+export default function StubPage({ title, blurb, archive }) {
   return (
-    <main className={s.page}>
-      <section className={s.wrap} style={{ paddingTop: 48, paddingBottom: 120 }}>
-        <div className={s.sectionHead} style={{ alignItems: 'flex-start', flexDirection: 'column', gap: 18 }}>
-          <div className={s.kicker}>
-            <span>{kicker}</span>
-          </div>
-          <div className={s.sectionTitle}>
-            <h1 className={s.h2}>{title}</h1>
-            <span className={s.sub}>{blurb}</span>
-          </div>
-          <div className={s.links} style={{ marginTop: 12 }}>
-            {archive && (
-              <Link className={s.link} href={archive.href}>
-                {archive.label} →
-              </Link>
-            )}
-            <Link className={s.link} href="/">
-              ← Back home
-            </Link>
-          </div>
+    <main>
+      <section className={`${q.col} ${q.intro}`}>
+        <h1 className={q.name}>{title}</h1>
+        <p>{blurb}</p>
+        <div className={q.linkRow}>
+          {archive && (
+            <>
+              <Link href={archive.href}>{archive.label}</Link>
+              {' · '}
+            </>
+          )}
+          <Link href="/">Back home</Link>
         </div>
       </section>
     </main>

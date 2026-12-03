@@ -69,7 +69,7 @@ export default function Page() {
             gradual preferences (“segment 17 tends to help”) instead of on/off guesses.
           </p>
         </Prose>
-        <Figure provenance="illustrative" caption="A live simulation of the two search spaces with the real sizes. Rose = a trial that breaks the 25% cap.">
+        <Figure provenance="illustrative" caption="A live simulation of the two search spaces with the real sizes. Grey = a trial that breaks the 25% cap.">
           <SubsetSearchViz />
         </Figure>
         <Callout kind="challenge" title="Why not just penalize invalid trials?">

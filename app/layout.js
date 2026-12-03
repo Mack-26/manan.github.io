@@ -12,6 +12,8 @@ const serif = localFont({
   variable: '--font-serif',
   display: 'swap',
   fallback: ['Georgia', 'Times New Roman', 'serif'],
+  // Size-match the fallback against a serif, so text never flashes in Arial while the font loads.
+  adjustFontFallback: 'Times New Roman',
 });
 
 export const metadata = {

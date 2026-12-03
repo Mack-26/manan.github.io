@@ -46,8 +46,6 @@ export default async function ProjectPage({ params }) {
             gap: '0.4rem',
             fontSize: '0.8rem',
             color: 'var(--fg-muted)',
-            textTransform: 'uppercase',
-            letterSpacing: '0.1em',
             marginBottom: '3rem',
           }}
           className="link-line"
@@ -60,8 +58,6 @@ export default async function ProjectPage({ params }) {
           style={{
             display: 'block',
             fontSize: '0.7rem',
-            textTransform: 'uppercase',
-            letterSpacing: '0.14em',
             fontWeight: 600,
             color: 'var(--accent)',
             marginBottom: '0.75rem',
@@ -111,8 +107,6 @@ export default async function ProjectPage({ params }) {
           <h2
             style={{
               fontSize: '0.72rem',
-              textTransform: 'uppercase',
-              letterSpacing: '0.14em',
               color: 'var(--fg-faint)',
               fontWeight: 600,
               marginBottom: '0.75rem',
@@ -137,8 +131,6 @@ export default async function ProjectPage({ params }) {
           <h2
             style={{
               fontSize: '0.72rem',
-              textTransform: 'uppercase',
-              letterSpacing: '0.14em',
               color: 'var(--fg-faint)',
               fontWeight: 600,
               marginBottom: '0.75rem',
@@ -164,8 +156,6 @@ export default async function ProjectPage({ params }) {
             <h2
               style={{
                 fontSize: '0.72rem',
-                textTransform: 'uppercase',
-                letterSpacing: '0.14em',
                 color: 'var(--fg-faint)',
                 fontWeight: 600,
                 marginBottom: '1rem',
@@ -196,8 +186,6 @@ export default async function ProjectPage({ params }) {
             <h2
               style={{
                 fontSize: '0.72rem',
-                textTransform: 'uppercase',
-                letterSpacing: '0.14em',
                 color: 'var(--fg-faint)',
                 fontWeight: 600,
                 marginBottom: '1rem',
@@ -232,8 +220,6 @@ export default async function ProjectPage({ params }) {
             <h2
               style={{
                 fontSize: '0.72rem',
-                textTransform: 'uppercase',
-                letterSpacing: '0.14em',
                 color: 'var(--fg-faint)',
                 fontWeight: 600,
                 marginBottom: '1rem',
@@ -287,8 +273,6 @@ export default async function ProjectPage({ params }) {
             <h2
               style={{
                 fontSize: '0.72rem',
-                textTransform: 'uppercase',
-                letterSpacing: '0.14em',
                 color: 'var(--fg-faint)',
                 fontWeight: 600,
                 marginBottom: '1rem',

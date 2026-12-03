@@ -132,8 +132,6 @@ export default async function PostPage({ params }) {
             display: 'inline-block',
             fontSize: '0.8rem',
             color: 'var(--fg-muted)',
-            textTransform: 'uppercase',
-            letterSpacing: '0.1em',
             marginBottom: '3rem',
           }}
           className="link-line"

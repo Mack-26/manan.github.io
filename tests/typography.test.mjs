@@ -37,3 +37,21 @@ test('no page-wide fade', () => {
 test('charts and pages use the shared palette, not the old olive/sage/rose hex values', () => {
   assert.deepEqual(offenders(/#4E5A2E|#B7C396|#BA9A91|#E0E7D7/i), []);
 });
+
+test('fallback while the font loads is a serif, not Arial', () => {
+  assert.match(fs.readFileSync('app/layout.js', 'utf8'), /adjustFontFallback:\s*'Times New Roman'/);
+});
+
+test('no inline uppercase labels in JSX either', () => {
+  assert.deepEqual(offenders(/textTransform:\s*['"]uppercase['"]/, (f) => /\.(js|jsx)$/.test(f)), []);
+});
+
+test('the /writing stub uses the quiet style, not the old kicker and heavy rule', () => {
+  const src = fs.readFileSync('components/home/StubPage.jsx', 'utf8');
+  assert.doesNotMatch(src, /s\.kicker|s\.sectionHead|s\.h2/);
+});
+
+test('captions name colours the charts actually use', () => {
+  assert.doesNotMatch(fs.readFileSync('components/projects/lilseeground/Page.jsx', 'utf8'), /green are mine/i);
+  assert.doesNotMatch(fs.readFileSync('components/projects/battery-lifetime/Page.jsx', 'utf8'), /Rose =/);
+});

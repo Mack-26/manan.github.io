@@ -126,7 +126,7 @@ export default function Page() {
             { value: '18×', label: 'fewer parameters', note: '4B vs 72B; the 2B model is 36× smaller' },
           ]}
         />
-        <Figure provenance="real" caption="Accuracy against model size (log scale). Grey points are SeeGround’s published backbones; green are mine. Both new models sit well above the trend the older models set.">
+        <Figure provenance="real" caption="Accuracy against model size (log scale). Grey points are SeeGround’s published backbones; blue are mine. Both new models sit well above the trend the older models set.">
           <ScatterChart
             points={scatterPoints}
             groups={{
