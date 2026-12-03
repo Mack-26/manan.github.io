@@ -5,9 +5,9 @@ import q from './quiet.module.css';
 export default function StubPage({ title, blurb, archive }) {
   return (
     <main>
-      <section className={`${q.col} ${q.intro}`}>
+      <section className={q.wrap} style={{ paddingTop: 'clamp(40px, 6vw, 96px)', paddingBottom: 120 }}>
         <h1 className={q.name}>{title}</h1>
-        <p>{blurb}</p>
+        <p style={{ fontSize: 20, lineHeight: 1.6, color: 'var(--ink-2)', maxWidth: '38em' }}>{blurb}</p>
         <div className={q.linkRow}>
           {archive && (
             <>

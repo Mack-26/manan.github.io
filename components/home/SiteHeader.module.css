@@ -1,7 +1,8 @@
 .header {
-  max-width: 688px;
+  --gutter: clamp(24px, 6.667vw, 96px);
+  max-width: calc(1440px + 2 * var(--gutter));
   margin: 0 auto;
-  padding: 24px 24px 0;
+  padding: 28px var(--gutter) 0;
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
@@ -9,9 +10,10 @@
   gap: 8px 24px;
   font-family: var(--serif);
 }
-.brand { font-size: 17px; font-weight: 600; color: var(--ink); }
-.nav { display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 15px; }
+.brand { font-size: 20px; font-weight: 600; color: var(--ink); }
+.nav { display: flex; flex-wrap: wrap; gap: 4px 28px; font-size: 17px; }
 .nav a { color: var(--ink-2); transition: color 160ms ease; }
 .nav a:hover { color: var(--ink); }
 .header a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-radius: 4px; }
+@media (max-width: 759px) { .nav { gap: 4px 18px; font-size: 16px; } }
 @media (prefers-reduced-motion: reduce) { .nav a { transition: none; } }

@@ -22,6 +22,10 @@ test('intro names the facts the owner gave', () => {
   const text = intro.join(' ');
   for (const s of ['ENGR 100', 'Corso', 'CVPR 2027', 'Zell']) assert.ok(text.includes(s), s);
   assert.doesNotMatch(text, /lending|credit|classroom/i);
+  // Manan's own voice from the old site stays; no phrases that age.
+  assert.ok(text.includes('I learn best by building'));
+  assert.ok(text.includes('messing around'));
+  assert.doesNotMatch(text, /this summer/i);
 });
 
 test('education and links', () => {

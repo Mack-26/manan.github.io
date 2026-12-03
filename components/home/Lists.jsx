@@ -36,23 +36,27 @@ export function ListSection({ title, rows }) {
 
 export function HomeLists() {
   return (
-    <div className={q.col}>
-      <ListSection
-        title="Research"
-        rows={researchProjects.map((p) => ({ key: p.id, title: p.title, sub: p.status, href: `/research#${p.id}` }))}
-      />
-      <ListSection
-        title="Experience"
-        rows={experience.map((e) => ({ key: e.org + e.role, title: e.org, sub: e.role, date: e.dates }))}
-      />
-      <ListSection
-        title="Honours"
-        rows={honours.map((h) => ({ key: h.title, title: h.title, sub: h.detail, date: h.dates, href: h.href }))}
-      />
-      <ListSection
-        title="Education"
-        rows={education.map((e) => ({ key: e.org, title: e.org, sub: e.degree, date: e.dates }))}
-      />
+    <div className={`${q.wrap} ${q.lists}`}>
+      <div>
+        <ListSection
+          title="Research"
+          rows={researchProjects.map((p) => ({ key: p.id, title: p.title, sub: p.status, href: `/research#${p.id}` }))}
+        />
+      </div>
+      <div>
+        <ListSection
+          title="Experience"
+          rows={experience.map((e) => ({ key: e.org + e.role, title: e.org, sub: e.role, date: e.dates }))}
+        />
+        <ListSection
+          title="Honours"
+          rows={honours.map((h) => ({ key: h.title, title: h.title, sub: h.detail, date: h.dates, href: h.href }))}
+        />
+        <ListSection
+          title="Education"
+          rows={education.map((e) => ({ key: e.org, title: e.org, sub: e.degree, date: e.dates }))}
+        />
+      </div>
     </div>
   );
 }

@@ -9,9 +9,10 @@ export const LINKS = {
 };
 
 export const intro = [
-  'I’m an MS student in Electrical and Computer Engineering at the University of Michigan, and a Graduate Student Instructor for ENGR 100: Computational Machine Learning.',
-  'I work in Jason Corso’s lab on video and vision-language models: long videos, surgical video, and whether a model is actually looking at what it describes. A first-author paper is in review at CVPR 2027.',
-  'I’m a 2026–2027 Zell Entrepreneur, with $10,000 in funding to build Horizon. Before Michigan I spent two years at AuxoAI building retrieval and text-to-SQL systems, and this summer I was an AI engineering intern at Honeywell.',
+  'I’m Manan, an AI engineer and researcher doing my MS in Electrical & Computer Engineering at the University of Michigan, where I’m also a Graduate Student Instructor for ENGR 100: Computational Machine Learning.',
+  'These days I’ve been spending most of my time in Jason Corso’s lab, messing around with video and vision-language models: long videos, surgical video, and whether a model is really looking at what it describes. A first-author paper is in review at CVPR 2027.',
+  'I’m also a 2026–2027 Zell Entrepreneur, with $10,000 to build Horizon. Before Michigan I spent two years at AuxoAI building retrieval and text-to-SQL systems, and in 2026 I was an AI engineering intern at Honeywell.',
+  'I learn best by building, so a lot of what’s here started as a question I wanted to see working for myself. I’d love to give back too, so if there’s any way I can help, my inbox is open :)',
 ];
 
 export const experience = [

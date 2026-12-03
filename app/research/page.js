@@ -23,8 +23,10 @@ export default function Research() {
             {researchProjects.map((p) => (
               <li key={p.id} id={p.id} className={s.item}>
                 <div className={s.meta}>
-                  {p.when} · {p.where}
+                  <span>{p.when}</span>
+                  <span>{p.where}</span>
                 </div>
+                <div className={s.body}>
                 <h3 className={s.h3}>{p.title}</h3>
                 <p className={s.summary}>{p.summary}</p>
                 <p className={s.results}>{p.results.join(' · ')}</p>
@@ -37,6 +39,7 @@ export default function Research() {
                     </>
                   )}
                 </p>
+                </div>
               </li>
             ))}
           </ol>
@@ -44,7 +47,9 @@ export default function Research() {
 
         <section id="reading" className={s.section} aria-labelledby="reading-h">
           <h2 id="reading-h" className={s.h2}>Reading</h2>
-          <p className={s.summary}>{reading.intro}</p>
+          <div className={s.readingGrid}>
+          <p className={s.readingIntro}>{reading.intro}</p>
+          <div>
           {TOPICS.map((t) => {
             const papers = reading.papers.filter((p) => p.topic === t);
             if (!papers.length) return null;
@@ -69,6 +74,8 @@ export default function Research() {
               </div>
             );
           })}
+          </div>
+          </div>
         </section>
       </div>
     </main>

@@ -219,8 +219,8 @@ export default function Explore() {
         <div className={s.exploreHead}>
           <h2 className={s.exploreH2}>What I’m exploring</h2>
           <p className={s.exploreSub}>
-            Three small interactive pieces on how machines perceive, learn and reason. More in{' '}
-            <Link href="/work">my work</Link>.
+            How machines perceive, learn, and reason. Open one to play with it, or{' '}
+            <Link href="/work">explore my work</Link>.
           </p>
         </div>
 

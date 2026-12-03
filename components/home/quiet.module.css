@@ -1,69 +1,101 @@
-/* The quiet column: home intro, lists and footer. One serif, 640px wide. */
-.col {
-  max-width: 688px; /* 640px of text plus 24px padding each side */
+/* Home layout: the same full-width grid as the demos below, so every section lines up.
+   One serif throughout. Desktop ≥ 1100px: two columns. Below 900px: one column. */
+.wrap {
+  --gutter: clamp(24px, 6.667vw, 96px);
+  max-width: calc(1440px + 2 * var(--gutter));
   margin: 0 auto;
-  padding: 0 24px;
+  padding: 0 var(--gutter);
 }
 
-.intro { padding-top: 48px; scroll-margin-top: 24px; }
+/* Intro: words left, headshot right */
+.intro {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: clamp(32px, 5vw, 96px);
+  align-items: center;
+  padding-top: clamp(40px, 6vw, 96px);
+  scroll-margin-top: 24px;
+}
+.name {
+  margin: 0 0 24px;
+  font-size: clamp(40px, 4.6vw, 64px);
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+.intro p {
+  margin: 0 0 16px;
+  max-width: 38em;
+  font-size: clamp(18px, 1.45vw, 21px);
+  line-height: 1.6;
+  color: var(--ink);
+}
 .headshot {
-  width: 96px;
-  height: 96px;
+  justify-self: center;
+  width: clamp(200px, 24vw, 340px);
+  aspect-ratio: 1;
+  height: auto;
   border-radius: 50%;
   object-fit: cover;
 }
-.name {
-  margin: 20px 0 16px;
-  font-size: 28px;
-  font-weight: 600;
-  line-height: 1.2;
-  letter-spacing: -0.01em;
-}
-.intro p { margin: 0 0 14px; font-size: 17px; line-height: 1.6; color: var(--ink); }
-.linkRow { margin-top: 18px; font-size: 16px; color: var(--ink-2); }
-.linkRow a {
+.linkRow { margin-top: 22px; font-size: 17px; color: var(--ink-2); }
+.linkRow a, .footer a, .talkSub a {
   color: var(--link);
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
 }
 
-.section { margin-top: 48px; }
-.h2 { margin: 0 0 8px; font-size: 15px; font-weight: 600; color: var(--ink-2); }
+/* Lists: research on the left, experience, honours and education on the right */
+.lists {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 0 clamp(32px, 5vw, 96px);
+  margin-top: clamp(48px, 6vw, 96px);
+}
+.section { margin-bottom: 40px; }
+.h2 { margin: 0 0 10px; font-size: 17px; font-weight: 600; color: var(--ink-2); }
 .rows { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--hairline); }
 .row {
   display: grid;
   grid-template-columns: 1fr auto;
   column-gap: 24px;
-  padding: 12px 0;
+  padding: 14px 0;
   border-bottom: 1px solid var(--hairline);
   color: var(--ink);
 }
 a.row:hover .title { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
-.title { font-size: 17px; line-height: 1.4; }
-.sub { grid-column: 1; font-size: 15px; line-height: 1.45; color: var(--ink-2); }
+.title { font-size: 18px; line-height: 1.4; }
+.sub { grid-column: 1; font-size: 16px; line-height: 1.45; color: var(--ink-2); }
 .date {
   grid-column: 2;
   grid-row: 1;
-  font-size: 15px;
+  font-size: 16px;
   color: var(--ink-2);
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
   padding-top: 2px;
 }
 
+/* Footer */
 .footer {
-  margin-top: 72px;
-  padding: 20px 24px 40px;
+  margin-top: clamp(64px, 8vw, 120px);
+  padding-top: 32px;
+  padding-bottom: 48px;
   border-top: 1px solid var(--hairline);
-  font-size: 15px;
-  color: var(--ink-2);
 }
-.footer a { color: var(--link); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.talk { display: block; font-size: clamp(28px, 3vw, 40px); font-weight: 600; letter-spacing: -0.01em; }
+.talkSub { display: block; margin-top: 6px; font-size: 18px; color: var(--ink-2); }
+.copy { display: block; margin-top: 28px; font-size: 15px; color: var(--ink-2); }
 
-.col a:focus-visible, .footer a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-radius: 4px; }
+.wrap a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-radius: 4px; }
 
+@media (max-width: 899px) {
+  .intro { grid-template-columns: 1fr; gap: 24px; }
+  .headshot { order: -1; justify-self: start; width: 120px; }
+  .lists { grid-template-columns: 1fr; }
+}
 @media (max-width: 420px) {
   .row { grid-template-columns: 1fr; }
-  .date { grid-column: 1; grid-row: auto; padding-top: 2px; }
+  .date { grid-column: 1; grid-row: auto; }
 }
