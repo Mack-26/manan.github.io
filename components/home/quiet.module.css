@@ -46,6 +46,17 @@
   text-underline-offset: 3px;
 }
 
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+/* The first paragraph leads, since there's no big name above it. */
+.intro p:first-of-type { font-size: clamp(22px, 2vw, 28px); line-height: 1.45; }
+
 /* Lists: research on the left, experience, honours and education on the right */
 .lists {
   display: grid;

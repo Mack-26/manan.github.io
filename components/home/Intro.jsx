@@ -5,7 +5,8 @@ export default function Intro() {
   return (
     <section id="about" className={`${q.wrap} ${q.intro}`}>
       <div>
-        <h1 className={q.name}>Manan Arora</h1>
+        {/* The header already shows the name; keep it for screen readers only. */}
+        <h1 className={q.srOnly}>Manan Arora</h1>
         {intro.map((p) => (
           <p key={p.slice(0, 24)}>{p}</p>
         ))}
