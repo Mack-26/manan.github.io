@@ -18,7 +18,6 @@
 .dates {
   font-family: var(--mono);
   font-size: 11px;
-  letter-spacing: 0.06em;
   color: var(--muted);
   margin-top: 6px;
 }
@@ -43,8 +42,6 @@
 }
 .futureKicker {
   font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
   font-size: 11px;
   line-height: 1.5;
 }

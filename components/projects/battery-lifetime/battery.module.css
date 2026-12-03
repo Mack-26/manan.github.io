@@ -26,7 +26,7 @@
 .nodeTitle small { display: block; font-weight: 400; font-size: 0.8rem; color: var(--muted); margin-top: 0.15rem; }
 .loop { font-family: var(--mono); font-size: 0.7rem; color: var(--olive); margin-left: 0.4rem; }
 .detail { position: sticky; top: 6rem; border: 1px solid var(--hairline); border-radius: 10px; padding: 1.25rem 1.4rem; background: var(--stone); }
-.detailKicker { font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.detailKicker { font-family: var(--mono); font-size: 0.68rem; color: var(--muted); }
 .detailTitle { font-size: 1.2rem; font-weight: 600; margin: 0.3rem 0 0.8rem; }
 .detail p { font-size: 0.94rem; line-height: 1.65; color: var(--ink-2); margin-bottom: 0.8rem; }
 .detail p:last-child { margin-bottom: 0; }

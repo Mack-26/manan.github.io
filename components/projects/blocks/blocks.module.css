@@ -34,8 +34,6 @@
   display: inline-block;
   font-family: var(--mono);
   font-size: 0.75rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   color: var(--muted);
   margin-bottom: 2.5rem;
 }
@@ -45,8 +43,6 @@
   display: block;
   font-family: var(--mono);
   font-size: 0.72rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--olive);
   margin-bottom: 1rem;
 }
@@ -83,8 +79,6 @@
   display: block;
   font-family: var(--mono);
   font-size: 0.68rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: var(--muted);
   margin-bottom: 0.35rem;
 }
@@ -99,8 +93,6 @@
 .sectionLabel {
   font-family: var(--mono);
   font-size: 0.72rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--muted);
 }
 .sectionTitle {
@@ -138,8 +130,6 @@
   font-family: var(--mono);
   font-size: 0.62rem;
   font-weight: 500;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   color: var(--muted);
   border: 1px dashed var(--hairline);
   border-radius: 4px;
@@ -172,8 +162,6 @@
 .provenance {
   font-family: var(--mono);
   font-size: 0.65rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   padding: 0.15rem 0.45rem;
   border-radius: 4px;
   background: var(--stone);
@@ -197,7 +185,6 @@
   top: 10px;
   font-family: var(--mono);
   font-size: 0.68rem;
-  letter-spacing: 0.06em;
   background: rgba(28, 28, 28, 0.72);
   color: #fff;
   padding: 0.25rem 0.5rem;
@@ -224,8 +211,6 @@
   font-family: var(--mono);
   font-weight: 500;
   font-size: 0.7rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
   color: var(--muted);
   text-align: left;
   padding: 0.6rem 0.75rem;
@@ -252,8 +237,6 @@
   display: block;
   font-family: var(--mono);
   font-size: 0.68rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: var(--muted);
   margin-bottom: 0.4rem;
 }

@@ -26,7 +26,7 @@
 .iter { display: grid; grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr); gap: clamp(16px, 3vw, 40px); align-items: start; }
 .iterImg { width: 100%; border: 1px solid var(--hairline); border-radius: 10px; display: block; }
 .iterPhone { max-width: 250px; }
-.tag { display: inline-block; font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-bottom: 0.6rem; }
+.tag { display: inline-block; font-family: var(--mono); font-size: 0.68rem; color: var(--muted); margin-bottom: 0.6rem; }
 @media (max-width: 760px) { .iter { grid-template-columns: 1fr; } }
 
 /* ── Architecture layers ── */
@@ -34,7 +34,7 @@
 .layer { display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; align-items: center; border: 1px solid var(--hairline); border-radius: 10px; padding: 1rem 1.2rem; background: var(--paper); }
 .layer[data-tone='domain'] { background: var(--sage-light); border-color: var(--sage); }
 .layerName { font-weight: 600; font-size: 1rem; }
-.layerName small { display: block; font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 400; margin-top: 0.2rem; }
+.layerName small { display: block; font-family: var(--mono); font-size: 0.68rem; color: var(--muted); font-weight: 400; margin-top: 0.2rem; }
 .chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
 .chip { font-family: var(--mono); font-size: 0.74rem; padding: 0.25rem 0.6rem; border-radius: 100px; background: var(--stone); color: var(--ink-2); }
 .arrowDown { text-align: center; color: var(--muted); font-size: 0.8rem; line-height: 1; }

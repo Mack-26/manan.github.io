@@ -1,0 +1,35 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+
+// The demo panels keep their own look; everything else uses the one serif.
+const EXEMPT = path.join('components', 'home', 'panels');
+
+function walk(dir, out = []) {
+  for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+    const p = path.join(dir, e.name);
+    if (p.startsWith(EXEMPT)) continue;
+    if (e.isDirectory()) walk(p, out);
+    else if (/\.(js|jsx|mjs|css)$/.test(e.name)) out.push(p);
+  }
+  return out;
+}
+const files = () => ['app', 'components'].flatMap((d) => walk(d));
+const offenders = (re, only = () => true) =>
+  files().filter((f) => only(f) && re.test(fs.readFileSync(f, 'utf8')));
+
+test('only one typeface is loaded', () => {
+  assert.match(fs.readFileSync('app/layout.js', 'utf8'), /SourceSerif4-Variable/);
+  assert.deepEqual(offenders(/Geist|Playfair|Inter_Tight|font-playfair|font-inter-tight|font-geist/), []);
+});
+
+test('no uppercase labels and no scroll-snap', () => {
+  const css = (f) => f.endsWith('.css');
+  assert.deepEqual(offenders(/text-transform:\s*uppercase/, css), []);
+  assert.deepEqual(offenders(/scroll-snap-type:\s*y/, css), []);
+});
+
+test('no page-wide fade', () => {
+  assert.equal(fs.existsSync('app/template.js'), false);
+});

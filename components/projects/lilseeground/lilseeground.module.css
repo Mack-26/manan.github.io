@@ -12,7 +12,7 @@
 
 .panel { display: flex; flex-direction: column; gap: 1rem; }
 .filters { display: flex; flex-wrap: wrap; gap: 0.4rem; }
-.kicker { font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.kicker { font-family: var(--mono); font-size: 0.68rem; color: var(--muted); }
 .query { font-size: 1.1rem; line-height: 1.5; color: var(--ink); min-height: 4.5em; }
 .query::before { content: '“'; color: var(--muted); }
 .query::after { content: '”'; color: var(--muted); }

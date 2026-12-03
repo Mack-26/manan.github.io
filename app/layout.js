@@ -1,38 +1,17 @@
-import { Geist, Geist_Mono, Inter_Tight, Playfair_Display } from 'next/font/google';
+import localFont from 'next/font/local';
 import './globals.css';
 import SiteHeader from '@/components/home/SiteHeader';
 import { Analytics } from '@vercel/analytics/next';
 
-// Site typeface: Geist for everything, Geist Mono for labels, data and code.
-const geist = Geist({
-  subsets: ['latin'],
-  variable: '--font-geist',
+// One typeface for the whole site: Source Serif 4 (variable, 400–600, latin), self-hosted.
+// next/font/google can't build this family under Turbopack, so the file lives in app/fonts.
+const serif = localFont({
+  src: './fonts/SourceSerif4-Variable-latin.woff2',
+  weight: '400 600',
+  style: 'normal',
+  variable: '--font-serif',
   display: 'swap',
-});
-
-const geistMono = Geist_Mono({
-  subsets: ['latin'],
-  variable: '--font-geist-mono',
-  display: 'swap',
-});
-
-// Legacy faces, still used by the older /projects, /blog and /about pages until they're
-// rebuilt. Not preloaded, so the homepage doesn't pay for them.
-const interTight = Inter_Tight({
-  subsets: ['latin'],
-  weight: ['300', '400', '500', '600', '700'],
-  variable: '--font-inter-tight',
-  display: 'swap',
-  preload: false,
-});
-
-const playfair = Playfair_Display({
-  subsets: ['latin'],
-  weight: ['400', '700'],
-  style: ['normal', 'italic'],
-  variable: '--font-playfair',
-  display: 'swap',
-  preload: false,
+  fallback: ['Georgia', 'Times New Roman', 'serif'],
 });
 
 export const metadata = {
@@ -51,7 +30,7 @@ export default function RootLayout({ children }) {
   return (
     <html
       lang="en"
-      className={`${geist.variable} ${geistMono.variable} ${interTight.variable} ${playfair.variable}`}
+      className={serif.variable}
     >
       <body>
         <SiteHeader />
