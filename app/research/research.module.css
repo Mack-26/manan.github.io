@@ -1,3 +1,14 @@
+/* Same surface as the homepage, but not home.page: that class switches on the homepage's mandatory
+   scroll-snap, which on a page without snap points pins the scroll to the top. */
+.page {
+  --gutter: clamp(24px, 6.667vw, 96px);
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  overflow-x: clip;
+}
+.page a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+
 .top {
   padding-top: 56px;
   padding-bottom: 72px;

@@ -11,16 +11,14 @@ export const metadata = {
 
 export default function Research() {
   return (
-    <main className={home.page}>
+    <main className={s.page}>
       <section className={`${home.wrap} ${s.top}`}>
         <div className={home.kicker}>
           <span>Research</span>
         </div>
         <h1 className={s.h1}>Teaching models to watch, and to notice when they stop.</h1>
         <p className={s.lede}>
-          I work on video and vision-language models in Jason Corso’s lab at the University of Michigan: long and
-          medical videos, and whether a model is really grounded in what it sees. Write-ups here stay high level
-          while papers are in review.
+          I work on video and vision-language models in Jason Corso’s lab at the University of Michigan.
         </p>
         <div className={home.links}>
           <a className={home.link} href="#reading">
