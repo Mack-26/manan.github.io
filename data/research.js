@@ -65,30 +65,46 @@ export const researchProjects = [
   },
 ];
 
-const ROB599 = 'https://github.com/yayuanli-org/awesome-physical-ai/tree/main/courses/umich-26fall-rob599-physically-grounded-ai-agents';
-const notes = (dir) => `${ROB599}/lectures/${dir}`;
+// Papers I've read. Each links to the paper itself. Group by `topic`; groups render in TOPICS order.
+// Venue is the published venue when known, else 'arXiv'.
+export const TOPICS = [
+  'Representation and world models',
+  'Learning from human video',
+  'Robots that plan and act',
+  'Spotting mistakes',
+  'Agents that learn and remember',
+  'Many agents',
+];
 
 export const reading = {
-  course: 'ROB 599: Physically-Grounded AI Agents',
-  term: 'University of Michigan, Fall 2026',
-  instructors: 'Jason J. Corso and Yayuan Li',
-  courseHref: ROB599,
-  hubHref: 'https://yayuanli-org.github.io/awesome-physical-ai/',
-  repoHref: 'https://github.com/yayuanli-org/awesome-physical-ai',
   intro:
-    'This term I read my way through Awesome Physical AI, a shared database of papers on AI that sees and acts in the physical world, and debated it every week in ROB 599. Each session put two to four papers against each other on one question.',
-  debates: [
-    { topic: 'From virtual to physical AI', papers: ['ReAct'], href: notes('02-where-the-field-stands') },
-    { topic: 'The human as the embodiment', papers: ['Ego-Exo4D', 'GuideMe'], href: notes('04-human-as-the-embodiment') },
-    { topic: 'Representation: JEPA vs. diffusion', papers: ['I-JEPA', 'DDPM'], href: notes('05-representation') },
-    { topic: 'Anticipating on a robot: JEPA vs. diffusion', papers: ['VLA-JEPA', 'Cosmos Policy'], href: notes('06-anticipate') },
-    { topic: 'Deciding: pick a skill or write code', papers: ['SayCan', 'Code as Policies'], href: notes('07-decide') },
-    { topic: 'Acting from human video: hands vs. latent actions', papers: ['EgoScale', 'LAPT-Scale'], href: notes('08-act-from-human-video') },
-    { topic: 'Continual learning: training vs. architecture', papers: ['Self-Distillation', 'Nested Learning'], href: notes('09-continual-learning') },
-    { topic: 'Memory: full detail vs. short lessons', papers: ['ACE', 'ReasoningBank'], href: notes('10-memory') },
-    { topic: 'Multi-agent debate: argue or vote', papers: ['Multiagent Debate', 'Debate or Vote'], href: notes('11-multi-agent-debate') },
-    { topic: 'Agent swarms: with or without a lead', papers: ['Kimi K2.5 Agent Swarm', 'Scaling Agent Systems'], href: notes('12-agent-swarms') },
-    { topic: 'Mistake detection: what, when and where vs. why', papers: ['MATT', 'AHA'], href: notes('13-mistake-detection') },
-    { topic: 'Where the field disagrees', papers: ['Five open questions, no papers'], href: notes('14-where-the-field-disagrees') },
+    'Papers I’ve read closely, most of them argued over in ROB 599: Physically-Grounded AI Agents (University of Michigan, Fall 2026), where each week two papers went head to head on one question.',
+  papers: [
+    { topic: 'Representation and world models', title: 'Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture', short: 'I-JEPA', authors: 'Assran et al.', venue: 'ICCV 2023', href: 'https://arxiv.org/abs/2301.08243' },
+    { topic: 'Representation and world models', title: 'Denoising Diffusion Probabilistic Models', short: 'DDPM', authors: 'Ho, Jain, Abbeel', venue: 'NeurIPS 2020', href: 'https://arxiv.org/abs/2006.11239' },
+    { topic: 'Representation and world models', title: 'VLA-JEPA: Enhancing Vision-Language-Action Model with Latent World Model', authors: 'Sun et al.', venue: 'arXiv 2026', href: 'https://arxiv.org/abs/2602.10098' },
+    { topic: 'Representation and world models', title: 'Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning', authors: 'Kim et al.', venue: 'arXiv 2026', href: 'https://arxiv.org/abs/2601.16163' },
+
+    { topic: 'Learning from human video', title: 'Ego-Exo4D: Understanding Skilled Human Activity from First- and Third-Person Perspectives', authors: 'Grauman et al.', venue: 'CVPR 2024', href: 'https://arxiv.org/abs/2311.18259' },
+    { topic: 'Learning from human video', title: 'GuideMe: Multi-Domain Task Guidance and Intervention in Streaming Video', authors: 'Liu et al.', venue: 'ECCV 2026', href: 'https://arxiv.org/abs/2607.02991' },
+    { topic: 'Learning from human video', title: 'EgoScale: Scaling Dexterous Manipulation with Diverse Egocentric Human Data', authors: 'Zheng et al.', venue: 'arXiv 2026', href: 'https://arxiv.org/abs/2602.16710' },
+    { topic: 'Learning from human video', title: 'LAPT-Scale: Scaling Embodied Policies with Latent Action Pre-Training on Human Videos', authors: 'Xiang et al.', venue: 'CoRL 2026', href: 'https://arxiv.org/abs/2610.13732' },
+
+    { topic: 'Robots that plan and act', title: 'ReAct: Synergizing Reasoning and Acting in Language Models', authors: 'Yao et al.', venue: 'ICLR 2023', href: 'https://arxiv.org/abs/2210.03629' },
+    { topic: 'Robots that plan and act', title: 'Do As I Can, Not As I Say: Grounding Language in Robotic Affordances', short: 'SayCan', authors: 'Ahn et al.', venue: 'CoRL 2022', href: 'https://arxiv.org/abs/2204.01691' },
+    { topic: 'Robots that plan and act', title: 'Code as Policies: Language Model Programs for Embodied Control', authors: 'Liang et al.', venue: 'ICRA 2023', href: 'https://arxiv.org/abs/2209.07753' },
+
+    { topic: 'Spotting mistakes', title: 'Mistake Attribution: Fine-Grained Mistake Understanding in Egocentric Videos', short: 'MATT', authors: 'Li et al.', venue: 'CVPR 2026', href: 'https://arxiv.org/abs/2511.20525' },
+    { topic: 'Spotting mistakes', title: 'AHA: A Vision-Language-Model for Detecting and Reasoning Over Failures in Robotic Manipulation', authors: 'Duan et al.', venue: 'ICLR 2025', href: 'https://arxiv.org/abs/2410.00371' },
+
+    { topic: 'Agents that learn and remember', title: 'Self-Distillation Enables Continual Learning', authors: 'Shenfeld et al.', venue: 'arXiv 2026', href: 'https://arxiv.org/abs/2601.19897' },
+    { topic: 'Agents that learn and remember', title: 'Nested Learning: The Illusion of Deep Learning Architectures', authors: 'Behrouz et al.', venue: 'NeurIPS 2025', href: 'https://arxiv.org/abs/2512.24695' },
+    { topic: 'Agents that learn and remember', title: 'Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models', short: 'ACE', authors: 'Zhang et al.', venue: 'ICLR 2026', href: 'https://arxiv.org/abs/2510.04618' },
+    { topic: 'Agents that learn and remember', title: 'ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory', authors: 'Ouyang et al.', venue: 'ICLR 2026', href: 'https://arxiv.org/abs/2509.25140' },
+
+    { topic: 'Many agents', title: 'Improving Factuality and Reasoning in Language Models through Multiagent Debate', authors: 'Du et al.', venue: 'ICML 2024', href: 'https://arxiv.org/abs/2305.14325' },
+    { topic: 'Many agents', title: 'Debate or Vote: Which Yields Better Decisions in Multi-Agent Large Language Models?', authors: 'Choi et al.', venue: 'NeurIPS 2025', href: 'https://arxiv.org/abs/2508.17536' },
+    { topic: 'Many agents', title: 'Kimi K2.5: Visual Agentic Intelligence', authors: 'Kimi Team', venue: 'arXiv 2026', href: 'https://arxiv.org/abs/2602.02276' },
+    { topic: 'Many agents', title: 'Towards a Science of Scaling Agent Systems', authors: 'Kim et al.', venue: 'arXiv 2025', href: 'https://arxiv.org/abs/2512.08296' },
   ],
 };

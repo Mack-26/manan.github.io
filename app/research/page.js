@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import home from '@/components/home/home.module.css';
 import s from './research.module.css';
-import { researchProjects, reading } from '@/data/research';
+import { researchProjects, reading, TOPICS } from '@/data/research';
 
 export const metadata = {
   title: 'Research · Manan Arora',
@@ -67,35 +67,39 @@ export default function Research() {
         <div className={home.sectionHead}>
           <div className={home.sectionTitle}>
             <h2 id="reading-h" className={s.h2}>Reading</h2>
-            <span className={home.sub}>
-              {reading.course} · {reading.term}
-            </span>
           </div>
+          <span className={s.count}>{reading.papers.length} papers</span>
         </div>
         <div className={s.readingGrid}>
           <div className={s.readingIntro}>
             <p>{reading.intro}</p>
-            <p className={s.small}>Taught by {reading.instructors}.</p>
-            <div className={home.links}>
-              <a className={home.link} href={reading.hubHref} target="_blank" rel="noopener noreferrer">
-                Paper hub ↗
-              </a>
-              <a className={home.link} href={reading.courseHref} target="_blank" rel="noopener noreferrer">
-                Course notes ↗
-              </a>
-            </div>
           </div>
-          <ol className={s.debates} aria-label="Weekly debates">
-            {reading.debates.map((d, i) => (
-              <li key={d.topic}>
-                <a href={d.href} target="_blank" rel="noopener noreferrer" className={s.debate}>
-                  <span className={s.num}>{String(i + 1).padStart(2, '0')}</span>
-                  <span className={s.topic}>{d.topic}</span>
-                  <span className={s.papers}>{d.papers.join(' · ')}</span>
-                </a>
-              </li>
-            ))}
-          </ol>
+          <div className={s.topics}>
+            {TOPICS.map((t) => {
+              const papers = reading.papers.filter((p) => p.topic === t);
+              if (!papers.length) return null;
+              return (
+                <div key={t} className={s.topicGroup}>
+                  <h3 className={s.topicH}>{t}</h3>
+                  <ul className={s.papers}>
+                    {papers.map((p) => (
+                      <li key={p.href}>
+                        <a href={p.href} target="_blank" rel="noopener noreferrer" className={s.paper}>
+                          <span className={s.paperTitle}>
+                            {p.short ? `${p.short}: ` : ''}
+                            {p.title}
+                          </span>
+                          <span className={s.paperMeta}>
+                            {p.authors} · {p.venue}
+                          </span>
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              );
+            })}
+          </div>
         </div>
       </section>
     </main>
