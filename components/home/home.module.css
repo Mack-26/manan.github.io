@@ -475,3 +475,9 @@
   .photoFrame .phB, .capText .phB { opacity: 0; }
   .card, .qStrip, .fadeText { transition: none; }
 }
+
+/* Explore heading in the quiet style; the panels below are unchanged. */
+.exploreHead { max-width: 640px; margin: 72px auto 8px; }
+.exploreH2 { margin: 0 0 6px; font-size: 15px; font-weight: 600; color: var(--ink-2); }
+.exploreSub { margin: 0; font-size: 17px; line-height: 1.6; color: var(--ink); }
+.exploreSub a { color: var(--link); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }

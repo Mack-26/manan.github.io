@@ -214,16 +214,14 @@ export default function Explore() {
   const reduced = useMedia('(prefers-reduced-motion: reduce)');
 
   return (
-    <section id="explore" className={`${s.wrap} ${s.snap}`}>
+    <section id="explore" className={s.wrap}>
       <div className={s.explore}>
-        <div className={s.sectionHead}>
-          <div className={s.sectionTitle}>
-            <h2 className={s.h2}>What I’m exploring</h2>
-            <span className={s.sub}>How machines perceive, learn, and reason.</span>
-          </div>
-          <Link href="/work" className={s.pill}>
-            Explore my work →
-          </Link>
+        <div className={s.exploreHead}>
+          <h2 className={s.exploreH2}>What I’m exploring</h2>
+          <p className={s.exploreSub}>
+            Three small interactive pieces on how machines perceive, learn and reason. More in{' '}
+            <Link href="/work">my work</Link>.
+          </p>
         </div>
 
         {wide === null ? (

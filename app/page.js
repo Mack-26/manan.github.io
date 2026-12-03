@@ -1,15 +1,15 @@
 import s from '@/components/home/home.module.css';
-import About from '@/components/home/About';
+import Intro from '@/components/home/Intro';
+import { HomeLists } from '@/components/home/Lists';
 import Explore from '@/components/home/Explore';
-import Experience from '@/components/home/Experience';
 import Footer from '@/components/home/Footer';
 
 export default function Home() {
   return (
     <main className={s.page}>
-      <About />
+      <Intro />
+      <HomeLists />
       <Explore />
-      <Experience />
       <Footer />
     </main>
   );

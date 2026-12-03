@@ -4,12 +4,10 @@ import styles from './SiteHeader.module.css';
 export const RESUME_URL = '/assets/Manan_Arora_Resume.pdf';
 
 const NAV = [
-  { href: '/work', label: 'Work' },
   { href: '/research', label: 'Research' },
+  { href: '/work', label: 'Work' },
   { href: '/writing', label: 'Writing' },
-  { href: '/#about', label: 'About', desktopOnly: true },
-  { href: RESUME_URL, label: 'Resume', external: true },
-  { href: '/#contact', label: 'Contact' },
+  { href: RESUME_URL, label: 'Résumé', external: true },
 ];
 
 export default function SiteHeader() {
@@ -19,13 +17,13 @@ export default function SiteHeader() {
         Manan Arora
       </Link>
       <nav aria-label="Main" className={styles.nav}>
-        {NAV.map(({ href, label, desktopOnly, external }) =>
+        {NAV.map(({ href, label, external }) =>
           external ? (
             <a key={label} href={href} target="_blank" rel="noopener noreferrer">
               {label}
             </a>
           ) : (
-            <Link key={label} href={href} className={desktopOnly ? styles.desktopOnly : undefined}>
+            <Link key={label} href={href}>
               {label}
             </Link>
           )

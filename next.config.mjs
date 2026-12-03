@@ -12,6 +12,8 @@ const nextConfig = {
   async redirects() {
     return [
       { source: '/projects/learnpool', destination: '/projects/horizon', permanent: true },
+      // The home page is the about page now.
+      { source: '/about', destination: '/', permanent: true },
       // The old VLM research card now lives on the Research page.
       { source: '/projects/vlm-research', destination: '/research', permanent: true },
     ];
