@@ -27,7 +27,7 @@ function fold(line) {
 export async function GET() {
   let photo = '';
   try {
-    const jpg = await readFile(path.join(process.cwd(), 'public/assets/avatar.jpg'));
+    const jpg = await readFile(path.join(process.cwd(), 'public/assets/headshot.jpg'));
     photo = `PHOTO;ENCODING=b;TYPE=JPEG:${jpg.toString('base64')}`;
   } catch {
     // Contact card still works without a photo.

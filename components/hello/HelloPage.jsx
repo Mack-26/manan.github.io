@@ -61,7 +61,7 @@ export default function HelloPage({ event }) {
   return (
     <main className={s.page}>
       <div className={s.intro}>
-        <img className={s.avatar} src="/assets/avatar.jpg" alt="Manan on a canyon hike" />
+        <img className={s.avatar} src="/assets/headshot.jpg" alt="Manan Arora" />
         <div>
           <h1 className={s.title}>Hi, I’m Manan.</h1>
           <p className={s.met}>{event ? `Good to meet you at ${event}.` : 'Good to meet you.'}</p>
