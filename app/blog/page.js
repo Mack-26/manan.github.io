@@ -26,7 +26,6 @@ export default function BlogPage() {
       >
         {/* Header */}
         <div style={{ marginBottom: '4rem' }}>
-          <span className="section-label">Writing</span>
           <h1
             style={{
               fontSize: 'clamp(2.5rem, 6vw, 4.5rem)',

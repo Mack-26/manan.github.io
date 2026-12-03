@@ -20,11 +20,6 @@ export default function FeaturedCard({ project }) {
         </div>
         <h2 className={s.title}>{project.title}</h2>
         <p className={s.hook}>{card.hook}</p>
-        <div className={s.tags}>
-          {project.tags.map((t) => (
-            <span key={t} className={s.tag}>{t}</span>
-          ))}
-        </div>
         <div className={s.metric}>
           <span className={s.metricValue}>{card.metric.value}</span>
           {card.metric.placeholder && <span className={s.prelim} title="Preliminary value, to be replaced">prelim.</span>}

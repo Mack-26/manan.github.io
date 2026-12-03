@@ -3,7 +3,7 @@ import Link from 'next/link';
 import FeaturedCard, { FeaturedGrid } from '@/components/projects/FeaturedCard';
 
 export const metadata = {
-  title: 'Projects | Manan Arora',
+  title: 'Work · Manan Arora',
   description: 'Research and engineering projects by Manan Arora in AI, ML, sustainability, and more.',
 };
 
@@ -26,21 +26,7 @@ export default function ProjectsPage() {
       >
         {/* Header */}
         <div style={{ marginBottom: '3.5rem' }}>
-          <span className="section-label">Selected Work</span>
-          <h1
-            className="serif"
-            style={{
-              fontSize: 'clamp(2.2rem, 5vw, 3.8rem)',
-              fontWeight: 700,
-              lineHeight: 1.08,
-              letterSpacing: '-0.02em',
-              marginTop: '0.75rem',
-              color: 'var(--text)',
-            }}
-          >
-            Projects &amp;{' '}
-            <span style={{ fontStyle: 'italic', fontWeight: 400 }}>Research</span>
-          </h1>
+          <h1 style={{ fontSize: '28px', fontWeight: 600, lineHeight: 1.2, letterSpacing: '-0.01em', color: 'var(--text)' }}>Work</h1>
           <p
             style={{
               fontSize: '1rem',
@@ -63,7 +49,7 @@ export default function ProjectsPage() {
 
         {/* More work */}
         <div style={{ marginTop: '5rem', maxWidth: '860px' }}>
-          <span className="section-label">More work</span>
+          <h2 className="section-label">More work</h2>
           <div style={{ borderTop: '1px solid var(--border)', marginTop: '1rem' }} />
 
           {projects.filter((p) => !p.featured).map((project) => (

@@ -41,9 +41,8 @@
 
 .eyebrow {
   display: block;
-  font-family: var(--mono);
-  font-size: 0.72rem;
-  color: var(--olive);
+  font-size: 15px;
+  color: var(--ink-2);
   margin-bottom: 1rem;
 }
 
@@ -89,11 +88,10 @@
 /* ── Section ── */
 .section { padding: 6rem 0 0; }
 .sectionHead { display: flex; align-items: baseline; gap: 1rem; margin-bottom: 1.75rem; }
-.sectionNum { font-family: var(--mono); font-size: 0.8rem; color: var(--olive); }
 .sectionLabel {
-  font-family: var(--mono);
-  font-size: 0.72rem;
-  color: var(--muted);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink-2);
 }
 .sectionTitle {
   font-size: clamp(1.6rem, 3.6vw, 2.3rem);

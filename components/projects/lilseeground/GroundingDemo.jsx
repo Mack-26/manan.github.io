@@ -15,7 +15,7 @@ function Ring({ pos, ok, label }) {
   if (!pos) return null;
   const x = pos.x * 100;
   const y = pos.y * 100;
-  const color = ok ? '#B7C396' : '#E07A6A';
+  const color = ok ? '#2A4F9E' : '#E07A6A'; // hit = link blue, miss = red (SVG attributes can't read CSS vars)
   const ty = y < 15 ? y + 5.6 : y - 8.6; // keep the tag inside the frame near the top edge
   return (
     <g>

@@ -40,5 +40,3 @@
 .metricLabel { font-size: 0.8rem; color: var(--muted); line-height: 1.4; }
 .prelim { font-family: var(--mono); font-size: 0.6rem; color: var(--muted); border: 1px dashed var(--hairline); border-radius: 4px; padding: 0.1rem 0.3rem; }
 
-.tags { display: flex; flex-wrap: wrap; gap: 0.35rem; }
-.tag { font-size: 0.68rem; padding: 0.2rem 0.6rem; border: 1px solid var(--hairline); border-radius: 100px; color: var(--ink-2); }

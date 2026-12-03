@@ -33,3 +33,7 @@ test('no uppercase labels and no scroll-snap', () => {
 test('no page-wide fade', () => {
   assert.equal(fs.existsSync('app/template.js'), false);
 });
+
+test('charts and pages use the shared palette, not the old olive/sage/rose hex values', () => {
+  assert.deepEqual(offenders(/#4E5A2E|#B7C396|#BA9A91|#E0E7D7/i), []);
+});
