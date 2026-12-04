@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { experience, honours, education, intro, LINKS } from '../data/profile.js';
+import { experience, honours, education, intro, LINKS, PRONUNCIATION } from '../data/profile.js';
+import fs from 'node:fs';
 
 const ZELL = 'https://zli.umich.edu/meet-the-2026-2027-zell-entrepreneurs/';
 
@@ -35,4 +36,9 @@ test('education and links', () => {
   assert.equal(education.length, 2);
   assert.equal(LINKS.email, 'aromanan@umich.edu');
   assert.equal(LINKS.resume, '/assets/Manan_Arora_Resume.pdf');
+});
+
+test('name pronunciation is set and shown in the header', () => {
+  assert.equal(PRONUNCIATION, 'MUH-nun uh-ROH-rah');
+  assert.match(fs.readFileSync('components/home/SiteHeader.jsx', 'utf8'), /PRONUNCIATION/);
 });

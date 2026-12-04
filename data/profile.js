@@ -1,6 +1,9 @@
 // Who I am, for the home page. Facts come from the résumé or from Manan directly (2026-12-03).
 // Horizon is named but not described: what it is is still being settled.
 
+// How to say my name, shown next to it in the header.
+export const PRONUNCIATION = 'MUH-nun uh-ROH-rah';
+
 export const LINKS = {
   github: 'https://github.com/Mack-26',
   linkedin: 'https://www.linkedin.com/in/mananarora2611/',
