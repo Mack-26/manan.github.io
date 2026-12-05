@@ -1,5 +1,35 @@
 export const projects = [
   {
+    slug: 'fused-training-kernels',
+    featured: true,
+    title: 'Fused Training Kernels',
+    type: 'ML Systems',
+    meta: 'Triton + CUDA C++ · H100 · 2026',
+    summary:
+      'Hand-written Triton and CUDA C++ forward and backward kernels for LLM training (RMSNorm, SwiGLU, RoPE, fused linear + cross-entropy), checked by 53 tests and benchmarked on an H100 against eager PyTorch, torch.compile and Liger-Kernel.',
+    tags: ['CUDA', 'Triton', 'H100', 'LLM training'],
+    card: {
+      hook: 'An atomic-free RMSNorm backward that beats torch.compile’s kernel, and a 1.5B model training with a 3× larger batch.',
+      metric: { value: '1.42×', label: 'faster RMSNorm backward than torch.compile' },
+      thumb: '/projects/fused-training-kernels/thumb.jpg',
+    },
+  },
+  {
+    slug: 'w4serve',
+    featured: true,
+    title: 'w4serve',
+    type: 'ML Systems',
+    meta: 'vLLM · H100 · 2026',
+    summary:
+      'INT4 (W4A16) inference for vLLM built from the quantizer up: AWQ written from scratch, Triton GEMV/GEMM kernels, a vLLM plugin with no fork, and a cache-aware router over vLLM replicas, benchmarked on H100 with Qwen3-8B.',
+    tags: ['vLLM', 'Quantization', 'Triton', 'Serving'],
+    card: {
+      hook: 'From-scratch AWQ that beats the official checkpoint, and a router that lifts prefix-cache hits from 51% to 77%.',
+      metric: { value: '1.41×', label: 'faster batch-1 generation than bf16 in vLLM' },
+      thumb: '/projects/w4serve/thumb.jpg',
+    },
+  },
+  {
     slug: 'lilseeground',
     featured: true,
     title: 'LilSeeGround',
